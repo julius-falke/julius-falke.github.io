@@ -1,0 +1,13 @@
+# Whitelist: only website files are allowed in this public repo.
+# Everything else (CVs, references, notes, etc.) is ignored by default.
+*
+!.gitignore
+!index.html
+!en.html
+!favicon.svg
+!fonts/
+!fonts/*.woff2
+!img/
+!img/*.png
+!img/*.jpg
+!img/*.svg
